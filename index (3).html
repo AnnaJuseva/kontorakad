@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c20">
+  <meta name="description" content="КОНТОРА АВТОМОБИЛЬНЫХЪ ДЕЛЪ | КАД. Автомобильные услуги в Рыбинске: детейлинг, химчистка, PDR, кузовной ремонт, СТО, шиномонтаж и запчасти.">
+  <title>КОНТОРА АВТОМОБИЛЬНЫХЪ ДЕЛЪ | КАД — Рыбинск</title>
+  <style>
+    :root{
+      --ink:#101c20;--ink2:#17282c;--paper:#e9e1d1;--paper2:#d9cdb8;
+      --gold:#b58a52;--gold2:#d0ad78;--muted:#a9a18f;--line:rgba(181,138,82,.42);
+      --serif:Georgia,"Times New Roman",serif;
+      --sans:Arial,Helvetica,sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);line-height:1.6}
+    a{color:inherit}
+    .topline{height:5px;background:linear-gradient(90deg,#6e4b2d,var(--gold2),#6e4b2d)}
+    .wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .hero{position:relative;min-height:570px;display:flex;align-items:center;overflow:hidden;
+      background:radial-gradient(ellipse at 50% 20%,#26383a 0,#101c20 62%);}
+    .hero:before,.hero:after{content:"";position:absolute;inset:18px;border:1px solid var(--line);pointer-events:none}
+    .hero:after{inset:26px;border-color:rgba(181,138,82,.16)}
+    .hero-inner{position:relative;z-index:1;width:min(1160px,calc(100% - 44px));margin:0 auto;text-align:center;padding:66px 0 74px}
+    .sign{display:block;width:min(100%,1000px);height:auto;margin:0 auto 34px;border:1px solid rgba(181,138,82,.45);box-shadow:0 20px 70px #0008}
+    .eyebrow{font-family:var(--serif);letter-spacing:.34em;text-transform:uppercase;color:var(--gold2);font-size:13px;margin:0 0 14px}
+    h1{font-family:var(--serif);font-size:clamp(34px,6vw,66px);line-height:1.02;letter-spacing:.035em;text-transform:uppercase;font-weight:500;margin:0 auto 20px;max-width:950px;color:#e3d2b5;text-shadow:0 3px 18px #000}
+    .hero p{font-size:clamp(16px,2vw,20px);color:#d2c8b7;max-width:700px;margin:0 auto 30px}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:12px 23px;text-decoration:none;text-transform:uppercase;letter-spacing:.11em;font-size:11px;font-weight:700;border:1px solid var(--gold);transition:.2s}
+    .btn.primary{background:var(--gold);color:#111b1d}
+    .btn.ghost{color:var(--gold2);background:transparent}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+    .nav{position:sticky;top:0;z-index:10;background:#0d171aee;backdrop-filter:blur(12px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:66px}
+    .brand{font-family:var(--serif);font-size:19px;letter-spacing:.13em;color:var(--gold2);text-decoration:none;white-space:nowrap}
+    .navlinks{display:flex;gap:25px;align-items:center}
+    .navlinks a{font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#d4c8b5}
+    .navlinks a:hover{color:var(--gold2)}
+    section{padding:94px 0;scroll-margin-top:72px}
+    .section-kicker{color:var(--gold);font-family:var(--serif);letter-spacing:.25em;text-transform:uppercase;font-size:12px;margin:0 0 12px}
+    h2{font-family:var(--serif);font-weight:500;font-size:clamp(31px,4.2vw,48px);line-height:1.12;color:#e4d6c0;margin:0 0 22px}
+    .intro{max-width:760px;color:#c5bdaf;font-size:17px}
+    .ornament{display:flex;align-items:center;gap:15px;width:min(340px,80%);margin:28px 0}
+    .ornament:before,.ornament:after{content:"";height:1px;background:var(--gold);flex:1}
+    .ornament span{color:var(--gold2);font-size:17px}
+    .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}
+    .photo-placeholder{min-height:330px;border:1px solid var(--line);background:linear-gradient(145deg,#1d3033,#101a1d);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;color:#bda47e;position:relative}
+    .photo-placeholder:before{content:"";position:absolute;inset:10px;border:1px dashed rgba(181,138,82,.35)}
+    .photo-placeholder span{position:relative;font-family:var(--serif);letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+    .services{background:#e8dfcf;color:#1b2525;position:relative}
+    .services h2{color:#1a2829}
+    .services .section-kicker{color:#8b6236}
+    .services .intro{color:#51534c}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}
+    .service-card{background:#f1eadc;border:1px solid #c8b99e;padding:0 0 22px;min-height:290px;display:flex;flex-direction:column}
+    .service-card .photo-placeholder{min-height:155px;border:0;border-bottom:1px solid #c8b99e;background:linear-gradient(145deg,#d9cdb8,#eee6d8);color:#81633d}
+    .service-card h3{font-family:var(--serif);font-weight:500;font-size:22px;margin:18px 20px 6px;color:#1c2929}
+    .service-card p{margin:0 20px;color:#5c5a51;font-size:14px}
+    .note{margin-top:30px;font-size:13px;color:#69665d}
+    .advantages{background:linear-gradient(180deg,#101c20,#152529)}
+    .adv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+    .adv{background:#142226;padding:30px 26px;min-height:170px}
+    .adv b{display:block;font-family:var(--serif);font-size:22px;color:var(--gold2);font-weight:500;margin-bottom:9px}
+    .adv p{margin:0;color:#bcb5a8;font-size:14px}
+    .gallery{background:#e8dfcf;color:#1b2525}
+    .gallery h2{color:#1a2829}.gallery .section-kicker{color:#8b6236}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:35px}
+    .gallery-grid .photo-placeholder{min-height:220px;background:linear-gradient(145deg,#d9cdb8,#f0e8da);color:#81633d;border-color:#c8b99e}
+    .gallery-grid .photo-placeholder:before{border-color:#bca987}
+    .contacts-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;margin-top:36px}
+    .contact-list{display:grid;gap:20px}
+    .contact-item{border-bottom:1px solid var(--line);padding:0 0 18px}
+    .contact-item small{display:block;text-transform:uppercase;letter-spacing:.18em;color:var(--gold);font-size:10px;margin-bottom:5px}
+    .contact-item a,.contact-item strong{font-family:var(--serif);font-size:23px;font-weight:500;text-decoration:none;color:#e5d7c0}
+    .contact-item a:hover{color:var(--gold2)}
+    .mapbox{min-height:340px;border:1px solid var(--line);background:linear-gradient(135deg,#203337,#101b1f);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}
+    .mapbox .map-mark{font-size:34px;color:var(--gold2)}
+    .mapbox p{color:#c3b9a7;max-width:300px}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:#8f8a7f;font-size:12px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    .footer-title{font-family:var(--serif);letter-spacing:.12em;color:var(--gold2);font-size:17px}
+    @media(max-width:800px){
+      .hero{min-height:490px}.hero-inner{padding:55px 0}
+      .nav-inner{padding:12px 0;align-items:flex-start;flex-direction:column;gap:8px}
+      .navlinks{width:100%;overflow-x:auto;padding:5px 0 9px;gap:19px}
+      .navlinks a{white-space:nowrap;font-size:10px}
+      section{padding:68px 0}
+      .about-grid,.contacts-grid{grid-template-columns:1fr;gap:28px}
+      .service-grid{grid-template-columns:repeat(2,1fr)}
+      .adv-grid{grid-template-columns:1fr}
+      .gallery-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:520px){
+      .wrap,.hero-inner{width:min(100% - 30px,1160px)}
+      .hero:before{inset:9px}.hero:after{inset:15px}
+      .sign{margin-bottom:25px}
+      .service-grid,.gallery-grid{grid-template-columns:1fr}
+      .service-card{min-height:0}
+      .service-card .photo-placeholder{min-height:185px}
+      .gallery-grid .photo-placeholder{min-height:210px}
+      .btn{width:100%}
+      .actions{padding:0 10px}
+      .contact-item a,.contact-item strong{font-size:21px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <img class="sign" src="assets/kad-sign.png" alt="Вывеска КОНТОРА АВТОМОБИЛЬНЫХЪ ДЕЛЪ — Рыбинск">
+      <p class="eyebrow">КАД · Рыбинск</p>
+      <h1>Автомобильная забота<br>с характером и историей</h1>
+      <p>Помогаем привести автомобиль в порядок — от царапины до ремонта.</p>
+      <div class="actions">
+        <a class="btn primary" href="tel:+79605331100">Позвонить</a>
+        <a class="btn ghost" href="https://vk.ru/kontorakad?w=club235992668" target="_blank" rel="noopener">Написать ВКонтакте</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav" aria-label="Основная навигация">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">КАД</a>
+      <div class="navlinks">
+        <a href="#about">О конторе</a><a href="#services">Услуги</a><a href="#advantages">Наш подход</a><a href="#gallery">Работы</a><a href="#contacts">Контакты</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="section-kicker">КОНТОРА АВТОМОБИЛЬНЫХ ДЕЛ</p>
+          <h2>Одно место —<br>много решений</h2>
+          <p class="intro">У нас работают мастера разных направлений, поэтому не нужно кататься по всему городу и искать сервис под каждую задачу.</p>
+          <div class="ornament"><span>✦</span></div>
+          <p class="intro">Расскажите, что случилось с машиной, — подскажем, с чего начать и к кому обратиться.</p>
+        </div>
+        <div class="photo-placeholder"><span>Место для фотографии<br>конторы / рабочего пространства</span></div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <p class="section-kicker">ЧЕМ МОЖЕМ ПОМОЧЬ</p>
+        <h2>Автомобильные услуги</h2>
+        <p class="intro">От ухода за внешним видом до технических и кузовных работ.</p>
+        <div class="service-grid">
+          <article class="service-card"><div class="photo-placeholder"><span>Добавьте фото</span></div><h3>Полировка и детейлинг</h3><p>Уход за внешним видом автомобиля и восстановление аккуратного вида.</p></article>
+          <article class="service-card"><div class="photo-placeholder"><span>Добавьте фото</span></div><h3>Химчистка салона</h3><p>Комплексная очистка и уход за интерьером автомобиля.</p></article>
+          <article class="service-card"><div class="photo-placeholder"><span>Добавьте фото</span></div><h3>Удаление вмятин PDR</h3><p>Удаление вмятин без покраски, когда это позволяет состояние кузова.</p></article>
+          <article class="service-card"><div class="photo-placeholder"><span>Добавьте фото</span></div><h3>Кузовной ремонт и покраска</h3><p>Работы по восстановлению кузова и лакокрасочного покрытия.</p></article>
+          <article class="service-card"><div class="photo-placeholder"><span>Добавьте фото</span></div><h3>СТО</h3><p>Техническое обслуживание и ремонт автомобиля.</p></article>
+          <article class="service-card"><div class="photo-placeholder"><span>Добавьте фото</span></div><h3>Шиномонтаж и запчасти</h3><p>Помощь с сезонной сменой шин и подбором необходимых деталей.</p></article>
+        </div>
+        <p class="note">Состав работ и возможность выполнения конкретной задачи уточняйте у мастеров.</p>
+      </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+      <div class="wrap">
+        <p class="section-kicker">СТАРИННАЯ НАДЁЖНОСТЬ · СОВРЕМЕННЫЙ ПОДХОД</p>
+        <h2>Дело мастера —<br>чтобы результат говорил сам за себя</h2>
+        <div class="adv-grid">
+          <div class="adv"><b>Разные направления</b><p>Несколько автомобильных услуг в одном месте — не нужно искать отдельный сервис для каждой задачи.</p></div>
+          <div class="adv"><b>Разговор по делу</b><p>Расскажите о проблеме, а мы подскажем, с чего лучше начать.</p></div>
+          <div class="adv"><b>Внимание к автомобилю</b><p>Подход к работе начинается с понимания задачи и состояния машины.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <p class="section-kicker">НАШИ РАБОТЫ</p>
+        <h2>Результат в деталях</h2>
+        <p class="intro">Здесь будут фотографии автомобилей и выполненных работ КАД.</p>
+        <div class="gallery-grid">
+          <div class="photo-placeholder"><span>Фото работы 01</span></div>
+          <div class="photo-placeholder"><span>Фото работы 02</span></div>
+          <div class="photo-placeholder"><span>Фото работы 03</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts">
+      <div class="wrap">
+        <p class="section-kicker">БУДЕМ НА СВЯЗИ</p>
+        <h2>Найдём решение<br>для вашего автомобиля</h2>
+        <p class="intro">Напишите нам в сообщения сообщества — ответим и сориентируем по работе.</p>
+        <div class="contacts-grid">
+          <div class="contact-list">
+            <div class="contact-item"><small>Адрес</small><strong>Ярославский тракт, 94<br>Рыбинск</strong></div>
+            <div class="contact-item"><small>Телефон</small><a href="tel:+79605331100">+7 (960) 533-11-00</a></div>
+            <div class="contact-item"><small>ВКонтакте</small><a href="https://vk.ru/kontorakad?w=club235992668" target="_blank" rel="noopener">Сообщество КАД ↗</a></div>
+            <div class="actions" style="justify-content:flex-start">
+              <a class="btn primary" href="tel:+79605331100">Позвонить</a>
+              <a class="btn ghost" href="https://vk.ru/kontorakad?w=club235992668" target="_blank" rel="noopener">Написать</a>
+            </div>
+          </div>
+          <div class="mapbox">
+            <div class="map-mark">⌖</div>
+            <p><strong>КОНТОРА АВТОМОБИЛЬНЫХЪ ДЕЛЪ</strong><br>Ярославский тракт, 94 · Рыбинск</p>
+            <a class="btn primary" href="https://yandex.ru/maps/10839/rybinsk/house/yaroslavskiy_trakt_94/Z0EYfg5gSEQAQFtifXxydXhlZw==/?ll=38.890117%2C58.034463&z=16" target="_blank" rel="noopener">Открыть Яндекс Карты</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span class="footer-title">КОНТОРА АВТОМОБИЛЬНЫХЪ ДЕЛЪ | КАД</span>
+      <span>Рыбинск · Ярославский тракт, 94</span>
+      <span>© КАД</span>
+    </div>
+  </footer>
+</body>
+</html>
